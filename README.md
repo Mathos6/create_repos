@@ -48,7 +48,7 @@ contient les sous-dossiers à publier (pas depuis l'intérieur d'un sous-dossier
 ### Utilisation ponctuelle
 
 ```bash
-git clone https://github.com/<toi>/create-repo.git
+git clone https://github.com/Mathos6/create-repo.git
 chmod +x create-repo/create_repo.sh
 cd /chemin/vers/ton/dossier/de/projets
 /chemin/vers/create-repo/create_repo.sh
