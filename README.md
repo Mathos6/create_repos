@@ -39,6 +39,7 @@ de repos ni planter sur les commits vides.
   ```
   gh auth login
   ```
+- PowerShell 7+ (pour Windows uniquement)
 
 ## Installation
 
@@ -82,6 +83,19 @@ create-repos --private
 ```
 
 ## Windows (PowerShell)
+
+Autoriser l'exécution des scripts PowerShell :
+
+```powershell
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+````
+
+Et installer la commande dans le PATH:
+
+```powershell
+.\install.ps1
+```
+
 
 Une version équivalente est fournie dans `create_repo.ps1` :
 
